@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+results/all_results.pkl
+results/partial_results.pkl
