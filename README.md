@@ -4,8 +4,8 @@
 [![Conference](https://img.shields.io/badge/KDD-2025-blue.svg)](https://arxiv.org/abs/2506.12389)
 
 > [!IMPORTANT]
-> **Paper (Latest Version):** Please refer to the **latest version** of our paper on arXiv for the complete algorithm specifications, theoretical proofs, and experimental benchmarks matching this repository:
-> **[Revisiting Clustering of Neural Bandits: Selective Reinitialization for Mitigating Loss of Plasticity (Latest PDF)](https://arxiv.org/pdf/2506.12389)**
+> **Paper (Latest Version):** Please refer to the **latest version** of our paper on arXiv:
+> **[Revisiting Clustering of Neural Bandits: Selective Reinitialization for Mitigating Loss of Plasticity (PDF)](https://arxiv.org/pdf/2506.12389)**
 
 Official implementation for **"Revisiting Clustering of Neural Bandits: Selective Reinitialization for Mitigating Loss of Plasticity"** (KDD 2025).
 
